@@ -1,1 +1,0 @@
-# Chiknichameli-by-Satyam-Tripathi
